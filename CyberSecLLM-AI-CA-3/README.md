@@ -77,17 +77,4 @@ Database      💾 MongoDB Atlas Cloud
 - 🧾 GDPR-style “My Data” dashboard
 - 🔐 JWT Role-based Access Control
 
----
 
-## 👥 Team & Acknowledgements
-
-| Name | GitHub |
-|------|--------|
-| Faheemuddin Sayyed | [@Faheem219](https://github.com/Faheem219) |
-| Sanidhya Awasthi   | [@Islinger19](https://github.com/Islinger19) |
-| Raghav Sonchhatra  | [@Rsonchhatra18](https://github.com/Rsonchhatra18) |
-
-### 🙌 Special Thanks
-- 🛠️ [Guardrails AI](https://github.com/guardrails-ai/guardrails)
-- 📚 [OWASP](https://owasp.org), [NIST](https://csrc.nist.gov)
-- 🧪 [SEvenLLM Benchmark](https://github.com/CSJianYang/SEevenLLM)
